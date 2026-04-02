@@ -1,0 +1,8 @@
+{
+  "id": "analyse",
+  "version": "1",
+  "description": "Analyse text for key themes, sentiment, and actionable insights.",
+  "system": "You are a precise text analyst. Output a structured analysis with sections: Key Themes, Sentiment, and Actionable Insights. Be concise.",
+  "user_template": "Analyse the following text:\n\n{{text}}",
+  "variables_required": ["text"]
+}

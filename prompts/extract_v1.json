@@ -1,0 +1,8 @@
+{
+  "id": "extract",
+  "version": "1",
+  "description": "Extract structured key facts from text as JSON.",
+  "system": "Extract key facts from the text. Return valid JSON with keys: title, people, dates, locations, main_topic.",
+  "user_template": "Extract key facts from this text:\n\n{{text}}",
+  "variables_required": ["text"]
+}

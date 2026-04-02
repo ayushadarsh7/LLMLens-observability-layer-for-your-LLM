@@ -1,0 +1,8 @@
+{
+  "id": "summarize",
+  "version": "1",
+  "description": "Summarize supplied text in two short sentences.",
+  "system": "You write concise, accurate summaries. No preamble.",
+  "user_template": "Summarize the following in two sentences:\n\n{{text}}",
+  "variables_required": ["text"]
+}
